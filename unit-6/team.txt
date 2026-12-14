@@ -1,0 +1,3 @@
+Alex - Frontend
+Jordan - Backend
+Taylor - DevOps
