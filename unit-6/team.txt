@@ -1,0 +1,3 @@
+Maya Lin - Frontend
+Devon Brooks - Backend
+Tariq Al-Mansoor - DevOps
