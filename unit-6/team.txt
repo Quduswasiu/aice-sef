@@ -1,3 +1,3 @@
-Alex - Frontend
-Jordan - Backend
-Taylor - DevOps
+Alex - Frontend developer
+Jordan - Backend developer
+Taylor - DevOps developer
